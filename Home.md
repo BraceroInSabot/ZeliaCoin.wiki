@@ -1,24 +1,24 @@
-# Base de Conhecimento — Plataforma de Gamificação Escolar
+# Bem-vindo à Base de Conhecimento do projeto
 
-Plataforma de apoio pedagógico desenvolvida para a **Escola Zélia de Lourdes Zacarelli Lopes**, voltada ao fortalecimento da disciplina, comportamento e engajamento dos alunos por meio de mecânicas de gamificação e economia de moedas virtuais.
+Esta plataforma é um projeto pedagógico desenvolvido para a **Escola Zélia de Lourdes Zacarelli Lopes**. Nosso propósito é fortalecer o engajamento, a disciplina e o bom convívio escolar utilizando a gamificação e uma economia de moedas virtuais.
 
 > [!NOTE]
-> O sistema permite que professores premiem atitudes positivas, participação em sala e cumprimento de deveres com moedas virtuais resgatáveis no ambiente escolar.
+> Cada atitude positiva importa. O sistema permite que professores reconheçam o esforço, a dedicação e a participação dos alunos no dia a dia escolar de forma simples e transparente.
 
 ---
 
-## Objetivos do Projeto
+## Nossos Objetivos
 
-* **Incentivo Comportamental**: Formar hábitos positivos e reforçar a disciplina através do reconhecimento imediato.
-* **Economia Virtual**: Estruturar um ecossistema de recompensas controlado e transparente.
-* **Gestão Pedagógica**: Oferecer aos professores ferramentas para acompanhar o desenvolvimento e a participação dos estudantes.
+Como incentivo contínuo, procuramos transformar para melhor a rotina e a vivência dentro e fora de sala de aula, valorizando boas atitudes e o cumprimento de deveres com reconhecimento dado aos alunos pelos professores. Por meio dessa, projetamos aprimorar o comportamento e ética do estudante, visando para proporcionar uma noção simples de planejamento e conquista através da gestão de suas moedas virtuais.
+
+Além disso, ao autenticar-se na plataforma, os usuários de professores possuem uma gestão e visão clara do engajamento e da evolução comportamental das turmaso ou de esutdantes específicos.
 
 ---
 
-## Acesso Rápido
+## O que você procura?
 
-| Seção | Descrição | Link Direto |
+| Seção | Conteúdo | Acesso |
 | :--- | :--- | :--- |
-| **Visão Pedagógica** | Regras da economia virtual, critérios de pontuação e resgates | [[Regras-da-Economia]] |
-| **Manuais de Uso** | Guias práticos para professores, alunos e administração | [[Guias-de-Uso]] |
-| **Arquitetura Técnica** | Tecnologias, modelo de dados e instruções de ambiente | [[Arquitetura-do-Sistema]] |
+| **Visão Pedagógica** | Entenda a dinâmica das moedas virtuais, critérios de pontuação e resgates | [[Regras-da-Economia]] |
+| **Guias Práticos** | Passo a passo simples para alunos, professores e equipe de gestão | [[Guias-de-Uso]] |
+| **Documentação Técnica** | Arquitetura, tecnologias utilizadas e instruções para desenvolvedores | [[Arquitetura-do-Sistema]] |
